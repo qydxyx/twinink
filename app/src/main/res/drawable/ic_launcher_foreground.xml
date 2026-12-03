@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Two overlapping ink drops: vermilion and rice-paper white. -->
+    <path
+        android:fillColor="#C45C4A"
+        android:pathData="M40,62
+            C40,50 48,40 54,32
+            C60,40 68,50 68,62
+            C68,72 60,80 54,80
+            C48,80 40,72 40,62 Z" />
+    <path
+        android:fillColor="#F2EDE6"
+        android:pathData="M50,66
+            C50,55 57,46 63,39
+            C69,46 76,55 76,66
+            C76,75 69,82 63,82
+            C57,82 50,75 50,66 Z" />
+    <path
+        android:fillColor="#C45C4A"
+        android:fillAlpha="0.55"
+        android:pathData="M54,64
+            C54,58 58,53 62,49
+            C65,53 68,58 68,64
+            C68,69 65,73 62,73
+            C59,73 54,69 54,64 Z" />
+</vector>

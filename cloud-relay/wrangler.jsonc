@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "twinink-relay",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-03",
+  // After `wrangler deploy`, the public URL is printed as
+  // https://twinink-relay.<your-workers-subdomain>.workers.dev
+  // Convert https to wss and put it in app/.../RelayUrls.kt as CLOUD_DEFAULT.
+  "vars": {
+    "IDLE_TTL_MS": "86400000"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "TWININK_ROOM", "class_name": "TwininkRoom" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["TwininkRoom"] }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
