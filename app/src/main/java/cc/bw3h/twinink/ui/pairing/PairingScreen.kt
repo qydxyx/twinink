@@ -53,6 +53,7 @@ import cc.bw3h.twinink.ui.theme.InkSuccess
 import cc.bw3h.twinink.ui.theme.InkVermilion
 import cc.bw3h.twinink.ui.theme.InkVermilionBright
 import cc.bw3h.twinink.util.RelayUrls
+import cc.bw3h.twinink.wallpaper.WallpaperLauncher
 import kotlinx.coroutines.delay
 
 @Composable
@@ -272,9 +273,38 @@ fun PairingScreen(
                 )
             }
 
+            Spacer(Modifier.height(16.dp))
+            Surface(
+                shape = RoundedCornerShape(20.dp),
+                color = MaterialTheme.colorScheme.surface,
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Column(Modifier.padding(20.dp)) {
+                    Text("主屏与锁屏快照", style = MaterialTheme.typography.titleLarge, color = InkPaper)
+                    Text(
+                        text = "长按主屏空白处，选「小组件」再选「双墨画布」，即可把画布快照放到主屏。点按组件会打开应用；不能在组件上画。",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = InkMuted,
+                        modifier = Modifier.padding(top = 8.dp),
+                    )
+                    Text(
+                        text = "点下面按钮，把「双墨画布」设为动态壁纸后，多数机型的锁屏也会显示同一张快照。这不是在系统锁屏上实时落笔，系统还可能延迟刷新组件和壁纸。加入房间后会出现「双墨正在同步」通知，用来在后台保持连接；可在通知或应用里结束同步。",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = InkMuted,
+                        modifier = Modifier.padding(top = 8.dp),
+                    )
+                    OutlinedButton(
+                        onClick = { WallpaperLauncher.openPicker(context) },
+                        modifier = Modifier.padding(top = 12.dp),
+                    ) {
+                        Text("设为锁屏 / 主屏壁纸")
+                    }
+                }
+            }
+
             Spacer(Modifier.height(24.dp))
             Text(
-                text = "这是应用内的锁屏风格画布，不会画在系统锁屏上。",
+                text = "对画仍在应用内完成。主屏组件和壁纸只展示快照，不会画在系统锁屏上。",
                 style = MaterialTheme.typography.bodyMedium,
                 color = InkMuted,
             )

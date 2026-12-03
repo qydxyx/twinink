@@ -1,4 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">双墨</string>
+    <string name="widget_name">双墨画布</string>
+    <string name="widget_description">在主屏显示共享画布的快照。点按后打开应用继续画，不能在组件上落笔。</string>
+    <string name="widget_loading">正在载入双墨快照…</string>
+    <string name="widget_preview_caption">共享画布快照</string>
+    <string name="wallpaper_name">双墨画布</string>
+    <string name="wallpaper_description">把共享画布快照设为壁纸。多数机型的锁屏也会显示同一张图，但这不是在系统锁屏上实时落笔。</string>
+    <string name="sync_channel_name">画布同步</string>
+    <string name="sync_channel_description">在房间内保持连接，并把画布快照更新到主屏组件和壁纸。</string>
+    <string name="sync_notification_title">双墨正在同步</string>
+    <string name="sync_notification_alone">房间 %1$s · 等待对方加入。可点通知打开应用，或结束同步。</string>
+    <string name="sync_notification_paired">房间 %1$s · 已连接双人。快照会更新到主屏和壁纸，系统可能延迟刷新。</string>
+    <string name="sync_notification_retry">房间 %1$s · 正在重新连接中继…</string>
+    <string name="sync_notification_error">房间 %1$s · 连接出错，点通知打开应用查看。</string>
+    <string name="sync_notification_idle">同步已结束</string>
+    <string name="sync_leave">结束同步</string>
 </resources>
